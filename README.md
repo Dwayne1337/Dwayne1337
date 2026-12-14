@@ -7,6 +7,6 @@ I’m Dwayne. I build native media apps, Rust UI components, and tools for perso
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <img width="100%" src="./assets/light.svg" alt="Monthly public commits and pull requests opened by Dwayne1337, with separate scales for each series">
+  <source media="(prefers-color-scheme: dark)" srcset="https://dwayne1337.github.io/Dwayne1337/dark.svg">
+  <img width="100%" src="https://dwayne1337.github.io/Dwayne1337/light.svg" alt="Monthly public and anonymized private contributions on separate scales, with public commit and pull request totals">
 </picture>

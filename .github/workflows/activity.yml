@@ -4,7 +4,7 @@ on:
     - cron: '23 2,8,14,20 * * *'
   workflow_dispatch:
   push:
-    branches: [main, design/profile]
+    branches: [main]
     paths: [activity.py, .github/workflows/activity.yml, README.md]
 
 permissions: {}
@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - run: python3 -m unittest
       - run: python3 activity.py
         env:
           GH_TOKEN: ${{ github.token }}
