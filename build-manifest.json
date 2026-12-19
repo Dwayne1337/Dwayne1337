@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "project": "Dwayne1337",
+  "platforms": [
+    "linux"
+  ],
+  "groups": [],
+  "signing": "No signing required for these checks.",
+  "checks": [
+    {
+      "name": "syntax-linux",
+      "platform": "linux",
+      "level": "syntax",
+      "toolchains": {
+        "python": "3"
+      },
+      "command": "python3 -m compileall -q -x '/(node_modules|[.]git|[.]venv)/' ."
+    }
+  ]
+}
