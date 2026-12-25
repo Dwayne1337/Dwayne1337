@@ -1,10 +1,9 @@
-I’m Dwayne. I build native media apps, Rust UI components, and tools for personal archives.
+<h1 align="center">Hi, I’m Dwayne</h1>
+<p align="center">I build native media apps, Rust UI components, and tools for personal archives.</p>
 
-- **[Cinlum](https://github.com/Dwayne1337/cinlum)** — A native, open-source client for Plex, Jellyfin, and Emby.
-- **[Velorra](https://github.com/Dwayne1337/velorra)** — A Rust toolkit for GPUI with themed controls, virtual lists, and native text editing.
-- **Archive tools** — [Export Discord chats](https://github.com/Dwayne1337/discord-chat-exporter), [browse your archive](https://github.com/Dwayne1337/discord-chat-viewer), or [save YouTube stream links](https://github.com/Dwayne1337/youtube-stream-grabber).
-
----
+- **[Cinlum](https://github.com/Dwayne1337/cinlum)** is an open-source client for Plex, Jellyfin, and Emby.
+- **[Velorra](https://github.com/Dwayne1337/velorra)** adds themed controls, virtual lists, and native text editing to GPUI.
+- **Archive tools** let you [export Discord chats](https://github.com/Dwayne1337/discord-chat-exporter), [browse the archives](https://github.com/Dwayne1337/discord-chat-viewer), and [save YouTube stream links](https://github.com/Dwayne1337/youtube-stream-grabber).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://dwayne1337.github.io/Dwayne1337/dark.svg">
